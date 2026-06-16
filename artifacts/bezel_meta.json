@@ -1,0 +1,17 @@
+{
+  "bot_name": "Bezel",
+  "clip_model": "openai/clip-vit-base-patch32",
+  "chat_model": "gpt-4.1-mini",
+  "sample_size": 1300,
+  "product_count": 1297,
+  "embedding_dim": 512,
+  "columns": [
+    "product_name",
+    "category",
+    "about_product",
+    "selling_price",
+    "product_url",
+    "image_url",
+    "product_text"
+  ]
+}

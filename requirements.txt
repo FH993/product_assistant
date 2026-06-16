@@ -1,0 +1,30 @@
+# Pinned to the exact versions verified working locally.
+#
+# torch / torchvision are pinned to CPU-ONLY wheels so the Streamlit Cloud
+# (Linux) build does not pull the multi-GB CUDA build and blow the free-tier
+# limits. The --extra-index-url + "+cpu" tag forces the CPU wheels.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.12.0+cpu
+torchvision==0.27.0+cpu
+
+streamlit==1.54.0
+openai==2.31.0
+
+# CLIP stack
+transformers==4.57.6
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.7.0
+regex==2026.4.4
+
+# Retrieval + data
+faiss-cpu==1.14.3
+pandas==2.3.3
+numpy==2.4.2
+pyarrow==23.0.1
+pillow==12.1.1
+requests==2.33.1
+tqdm==4.67.1
+
+# Only needed to REBUILD the index (build_index.py), not at runtime
+kagglehub==1.0.2

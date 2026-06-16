@@ -1,0 +1,7 @@
+[theme]
+# Ask Bezel — indigo / Lumen palette
+primaryColor = "#5B5BD6"
+backgroundColor = "#F7F7FB"
+secondaryBackgroundColor = "#EEECFB"
+textColor = "#1E1E2A"
+font = "sans serif"

@@ -1,5 +1,3 @@
-# product_assistant
-
 # 🤖 Ask Bezel — Multimodal Product Chatbot
 
 > *Your slightly-too-confident AI shopping expert.*
